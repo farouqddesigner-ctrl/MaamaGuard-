@@ -1,0 +1,7 @@
+{
+  "name": "MaamaGuard",
+  "description": "An AI maternal-health assistant designed to help pregnant women and healthcare workers identify pregnancy risks early using WHO guidelines and vision analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
